@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Field Visit Tracker",
+    "slug": "field-visit-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.fieldvisit.tracker" },
+    "ios": { "bundleIdentifier": "com.fieldvisit.tracker", "supportsTablet": false }
+  }
+}
